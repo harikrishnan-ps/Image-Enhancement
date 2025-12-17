@@ -1,4 +1,4 @@
-import SamplePage from './pages/SamplePage';
+import EnhancementPage from './pages/EnhancementPage';
 import type { ReactNode } from 'react';
 
 interface RouteConfig {
@@ -10,9 +10,9 @@ interface RouteConfig {
 
 const routes: RouteConfig[] = [
   {
-    name: 'Sample Page',
+    name: 'Low-Light Image Enhancer',
     path: '/',
-    element: <SamplePage />
+    element: <EnhancementPage />
   }
 ];
 
